@@ -187,7 +187,7 @@ The night helper knows the rules for:
 
 - every character in **Trouble Brewing**, **Bad Moon Rising** and **Sects & Violets**;
 - all the **experimental** characters;
-- the **Travellers** and the **Fabled and Loric** that act at night;
+- the **Travellers**, and the **Fabled and Loric** that change what happens at night or when somebody dies;
 
 including how they affect each other. For example: the Spy and Recluse registering as something else, the Vortox, the No Dashii's poison, the Lycanthrope's Faux Paw, Legion registering as a Minion, the Magician in the evil team's info, the Poppy Grower, the Marionette, the Lil' Monsta babysitter, and the Hermit having every Outsider ability on the script.
 
@@ -209,13 +209,13 @@ If you change something that was set up on the first night, like the Washerwoman
 
 ### The day
 
-The grimoire shows how many votes an execution needs. Record day abilities in **Tools → Day events**: the Slayer's shot, a nomination of the Virgin, the Witch's curse, and (when they're in play) the Golem, Gunslinger, Psychopath, Goblin, Damsel, Riot and Atheist. The app asks about anything that could change the result. For example, when the Slayer shoots the Recluse, it asks whether the Recluse registers as the Demon.
+The grimoire shows how many votes an execution needs. Record day abilities in **Tools → Day events**: the Slayer's shot, a nomination of the Virgin, the Witch's curse, and (when they're in play) the Golem, Psychopath, Goblin, Damsel, Puzzlemaster, Alsaahir, Fisherman, Cult Leader, Mezepheles, Harpy, Riot and Atheist, the Travellers who act by day (the Gunslinger, Judge, Gangster, Gnome...), and the Duchess, Doomsayer, Fiddler, Ferryman and Ventriloquist. Somebody with another character's ability (the Philosopher, Alchemist, Hermit...) is offered it too. The app asks about anything that could change the result. For example, when the Slayer shoots the Recluse, it asks whether the Recluse registers as the Demon.
 
 ### Deaths
 
 Shroud a token (tap it, then the shroud) and the app asks **how they died**: executed, at night, or other (a Traveller is exiled). Then it handles what follows:
 
-- **Protection:** the Fool, Sailor, Tea Lady, Devil's Advocate, Pacifist and Vizier.
+- **Protection:** the Fool, Sailor, Tea Lady, Devil's Advocate, Pacifist, Vizier, Scapegoat and Storm Catcher.
 - **Win conditions:** the Saint, Evil Twin, Mastermind, Klutz, Leviathan, Atheist and Goblin; the last Demon dying; two players left.
 - **Promotions:** the Scarlet Woman becoming the Demon, and the Imp's star-pass.
 - **What happens next:** the Undertaker's reminder, the Minstrel, the Sweetheart, Barber, Moonchild, Grandmother, Godfather and Zombuul, the Pixie gaining an ability, the Lleech's host, the Cannibal's lunch, the Hatter's tea party, the Farmer, Banshee and Plague Doctor.
