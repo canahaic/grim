@@ -66,13 +66,13 @@ You can add the app to your home screen ("Add to Home Screen" in Safari, "Instal
 
 ## Quick start
 
-1. **Setup → Select edition**: choose a script (Trouble Brewing is the easiest to learn on).
-2. **Setup → Select characters**: set the number of players, tick the characters, and fix anything the setup check flags ("Make these changes" does it for you).
-3. **Draw Characters** (each player taps a number and sees their token) or **Add All** (put everyone straight on the grimoire).
+1. **Setup → Choose a script**: choose a script (Trouble Brewing is the easiest to learn on).
+2. **Setup → Choose the characters**: set the number of players, tick the characters, and fix anything the setup check flags ("Choose for me" or "Do this for me" does it for you).
+3. **Let players draw** (each player taps a number and sees their token) or **Add all myself** (put everyone straight on the grimoire, then show each player their character: tap their token, then **Show to player**).
 4. On the **Grimoire**, tap each token and give it the player's name. Drag tokens to where people sit, then tap **Arrange**.
 5. Tap **Check**. Use **Pick the Demon bluffs**, then **Place the first night reminders**. When Check glows green you're ready.
 6. **Night Order → Step through the night**. Do what each card says and tap **Next**.
-7. In the day, tap a token and the shroud to execute someone. Each night, step through the night again.
+7. In the day, tap a token and **Mark as dead** to execute someone. Each night, step through the night again.
 8. When a team wins, the app tells you. **Tools → End game & reveal** gives you a reveal script and a summary to share.
 
 New to storytelling? Turn on **Setup → New storyteller guide**. It walks you through all of this on screen, one step at a time.
@@ -95,13 +95,13 @@ The script's name is shown at the top. When players' phones are connected, a sma
 
 ### Setup
 
-**Select edition.** Pick one of the three base scripts, or load a custom script: upload the JSON file, enter its URL, or paste it. Only load scripts from sources you trust.
+**Choose a script.** Pick one of the three base scripts, or load a custom script: upload the JSON file, enter its URL, or paste it. Only load scripts from sources you trust.
 
-**Select characters.**
+**Choose the characters.**
 - Set the number of players. The table shows the usual number of Townsfolk, Outsiders, Minions and Demons.
 - Tick the characters. The box at the top checks the numbers and allows for characters that change the setup: the Baron, Godfather, Fang Gu, Vigormortis, Balloonist, Hermit, Kazali, Lil' Monsta, Summoner, Lord of Typhon, Xaan, Legion, the Atheist and the rest. Characters that need another one, like the Choirboy (the King) or the Huntsman (the Damsel), are flagged too.
-- **Make these changes** swaps characters at random to fix the numbers. It leaves alone the characters you picked that change the setup.
-- **Draw Characters** lets players draw their tokens one at a time. **Add All** puts every character straight on the grimoire.
+- **Do this for me** swaps characters at random to fix the numbers. It leaves alone the characters you picked that change the setup.
+- **Let players draw** lets players draw their tokens one at a time. **Add all myself** puts every character straight on the grimoire.
 
 **The Drunk.** The Drunk's token shows both halves: the Drunk, and the Townsfolk they think they are. The app picks a Townsfolk that isn't in play and isn't a bluff, preferring one that learns things (so their false info matters). Change it from the token menu.
 
@@ -116,7 +116,7 @@ The script's name is shown at the top. When players' phones are connected, a sma
 - **Tap a token** to open its menu. From there you can:
   - name the player;
   - add a reminder;
-  - shroud them (dead or alive) and track their ghost vote;
+  - mark them as dead or bring them back to life and track their ghost vote;
   - turn the token upside down (alignment);
   - replace or remove the character;
   - show the token to the player;
@@ -213,7 +213,7 @@ The grimoire shows how many votes an execution needs. Record day abilities in **
 
 ### Deaths
 
-Shroud a token (tap it, then the shroud) and the app asks **how they died**: executed, at night, or other (a Traveller is exiled). Then it handles what follows:
+Mark a player as dead (tap their token, then **Mark as dead**) and the app asks **how they died**: executed, at night, or other (a Traveller is exiled). Then it handles what follows:
 
 - **Protection:** the Fool, Sailor, Tea Lady, Devil's Advocate, Pacifist, Vizier, Scapegoat and Storm Catcher.
 - **Win conditions:** the Saint, Evil Twin, Mastermind, Klutz, Leviathan, Atheist and Goblin; the last Demon dying; two players left.
@@ -250,7 +250,7 @@ Everyone needs an internet connection. Messages travel through free public relay
 - **Info Tokens**: full-screen cards to show players, like "This is the Demon", "These are your Minions" and "You are". Add your own with **Add info token**.
 - **Notes** (under More): a notepad for the game, saved on this device.
 - **Jinxes** (under More): the official jinxes between the characters on your script.
-- **Character sheet** (**Setup → Character Sheet**, or `sheet.html`): the current script's sheet, with a QR code so players can open it on their own phones.
+- **Character sheet** (**Setup → Character sheet**, or `sheet.html`): the current script's sheet, with a QR code so players can open it on their own phones.
 
 ### Saving and moving a game
 
@@ -258,7 +258,7 @@ The game is saved on your device as you go, so closing the app or refreshing is 
 
 ### Custom scripts and experimental characters
 
-Load a custom script from **Setup → Select edition**. All 181 official characters work, including the experimental ones:
+Load a custom script from **Setup → Choose a script**. All 181 official characters work, including the experimental ones:
 
 - **Tokens and images:** every character has its official token image, night order position, reminders and jinxes.
 - **Setup counts** are read from each character's setup text ("[+2 Outsiders]", "[-1 or +1 Outsider]", "[+1 Minion]", "[No Demon]", "[+the King]"...). Homebrew characters written the same way work too.
