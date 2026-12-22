@@ -48,6 +48,8 @@ Blood on the Clocktower is a trademark of The Pandemonium Institute. This is an 
 2. In the repository: **Settings → Pages → Deploy from a branch → `main`, folder `/ (root)`**.
 3. After a minute or two the app is at `https://<your-name>.github.io/<repository>/`.
 
+The official character icons come with the site (`build/img/roles/`, one per character), so it doesn't need the wiki to show them and works with a poor connection. GitHub's web uploader takes 100 files at a time, so the site package comes in batches: upload each one into the repository root.
+
 To update, upload the new files over the old ones. Phones keep a copy of the app, so after an update close and reopen it (or refresh) to get the new version.
 
 You can add the app to your home screen ("Add to Home Screen" in Safari, "Install app" in Chrome) and it opens full-screen like a normal app.
@@ -302,13 +304,15 @@ The interesting parts:
 
 | Path | What's there |
 | --- | --- |
-| `assets/js/night/roles.js` | Night logic for the base-edition characters. |
-| `assets/js/night/roles-extra.js` | Night logic for the experimental characters, Travellers and Fabled. |
+| `assets/js/night/roles.js` | The base-edition characters. Each character's entry holds everything about it: its night step, when it wakes, what happens when someone dies, how it can end the game, and how the summary tells it. |
+| `assets/js/night/roles-extra.js` | The same for the experimental characters, Travellers and Fabled. |
+| `assets/js/night/when.js` | Shared questions about the game so far (who died today, once-per-game abilities used...). |
 | `assets/js/night/state.js` | Reads the grimoire: who's who, registration, drunkenness and poison. |
+| `assets/js/night/log.js` | The game log. Deaths and the end of each day keep who was drunk or poisoned at that moment, so wins are judged as things were then. |
 | `assets/js/night/setup-rules.js` | Setup counts read from each character's setup text. |
 | `assets/js/night/checks.js` | The grimoire check. |
 | `assets/js/night/highlights.js` | The game story, key moments and summary. |
-| `assets/js/processes/night-helper.js` | The night helper. |
+| `assets/js/processes/night-helper.js` | The night helper. One rule here covers every character: a drunk or poisoned player's ability does nothing to the grimoire (characters only mark the exceptions, like a once-per-game ability being used up). |
 | `assets/js/processes/deaths.js` | What happens when someone dies. |
 | `assets/js/live/` | Players' phones (encrypted, over public relays). |
 | `assets/static/data/en_GB.js` | Character data (from the official release). |
