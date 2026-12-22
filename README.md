@@ -155,7 +155,7 @@ Tap **Tools** for:
 | Tool | What it does |
 | --- | --- |
 | **Add reminder** | Put any reminder on the grimoire. |
-| **Day events** | Record a Slayer shot, a Virgin nomination or the Witch's curse. The app works out what happens. |
+| **Day events** | Record what happens by day: a Slayer shot, a Virgin nomination, the Witch's curse, the Golem's nomination, a guess at the Damsel... The app works out what happens. |
 | **Game so far** | The night-by-night story of the game so far. See [Game so far](#game-so-far). |
 | **End game & reveal** | Finish the game: who won, a reveal script and a summary to share. |
 | **Add token** | Add a character token. |
@@ -181,7 +181,7 @@ Tap **Step through the night** (or any row) to open the **night helper**. For ea
 4. **Show to player**: shows the answer as a card you can turn round to the player.
 5. **Notes and buttons**: things to remember, and one-tap changes to the grimoire.
 
-When you record a choice, the obvious grimoire change happens by itself, with an **Undo**: the Poisoner's reminder moves, the Demon's target is marked dead, the Monk's protection goes on. Bigger changes are buttons you tap yourself, like swapping a token (the Pit-Hag, the Farmer) or changing someone's alignment (the Cult Leader, the Bounty Hunter's evil Townsfolk).
+When you record a choice, the obvious grimoire change happens by itself, with an **Undo**: the Poisoner's reminder moves, the Demon's target is marked dead, the Monk's protection goes on. If something protects the target, nobody dies: the card says why, and a button kills them "anyway" if you disagree. When a character changes (the Pit-Hag, the Barber, the Snake Charmer, the Fang Gu...), the tokens are swapped with the right alignments and you get a "You are now the..." card for each player it happened to. Changes that are your decision stay buttons you tap yourself.
 
 The night helper knows the rules for:
 
@@ -191,7 +191,7 @@ The night helper knows the rules for:
 
 including how they affect each other. For example: the Spy and Recluse registering as something else, the Vortox, the No Dashii's poison, the Lycanthrope's Faux Paw, Legion registering as a Minion, the Magician in the evil team's info, the Poppy Grower, the Marionette, the Lil' Monsta babysitter, and the Hermit having every Outsider ability on the script.
 
-When you reach the end of the night, the helper closes and the app moves to the day.
+When you reach the end of the night, the helper closes and the app moves to the day. If someone who must choose a player has nothing recorded, it tells you first (tap **Finish night** again to go on anyway).
 
 ### Answers: truth, tricks and lies
 
@@ -209,7 +209,7 @@ If you change something that was set up on the first night, like the Washerwoman
 
 ### The day
 
-The grimoire shows how many votes an execution needs. Record day abilities in **Tools → Day events**: the Slayer's shot, a nomination of the Virgin, the Witch's curse. The app asks about anything that could change the result. For example, when the Slayer shoots the Recluse, it asks whether the Recluse registers as the Demon.
+The grimoire shows how many votes an execution needs. Record day abilities in **Tools → Day events**: the Slayer's shot, a nomination of the Virgin, the Witch's curse, and (when they're in play) the Golem, Gunslinger, Psychopath, Goblin, Damsel, Riot and Atheist. The app asks about anything that could change the result. For example, when the Slayer shoots the Recluse, it asks whether the Recluse registers as the Demon.
 
 ### Deaths
 
@@ -265,7 +265,7 @@ Load a custom script from **Setup → Select edition**. All 181 official charact
 - **Night steps:** every character that wakes has one in the night helper, following the same rules. Defaults favour evil believably, and false info is only offered when an ability allows it.
 - **Homebrew characters:** the app can't know their rules. Their night step shows their reminder text and lets you record whatever they learn.
 
-Day-only abilities (the Alsaahir, Golem, Fisherman, Zealot, Politician, Heretic, the Damsel and Puzzlemaster guesses, Gangster, Gnome...) aren't automated. Run them from the rules text.
+Some day-only abilities (the Alsaahir, Fisherman, Zealot, Politician, the Puzzlemaster's guess, Gangster, Gnome...) aren't automated. Run them from the rules text.
 
 ### Running a game your own way
 
@@ -295,7 +295,8 @@ The source is a Symfony/Twig app with Webpack Encore. The static build renders e
 
 ```sh
 yarn install
-yarn build:pages      # writes the site to dist-pages/
+yarn build:pages      # writes the site to dist-pages/ (works on Windows too)
+yarn test             # checks the characters' rules (needs Node 22.7 or later)
 ```
 
 Upload the contents of `dist-pages/` (plus `LICENSE` and this `README.md`) to your Pages repository.
@@ -308,11 +309,13 @@ The interesting parts:
 | `assets/js/night/roles-extra.js` | The same for the experimental characters, Travellers and Fabled. |
 | `assets/js/night/when.js` | Shared questions about the game so far (who died today, once-per-game abilities used...). |
 | `assets/js/night/state.js` | Reads the grimoire: who's who, registration, drunkenness and poison. |
+| `assets/js/night/effects.js` | Who is drunk or poisoned and why, worked out from the characters in play and the reminders. An effect ends when whoever caused it dies, or is drunk or poisoned. It also holds the rule that a drunk or poisoned player's ability does nothing to the grimoire (characters only mark the exceptions, like a once-per-game ability being used up). |
 | `assets/js/night/log.js` | The game log. Deaths and the end of each day keep who was drunk or poisoned at that moment, so wins are judged as things were then. |
 | `assets/js/night/setup-rules.js` | Setup counts read from each character's setup text. |
 | `assets/js/night/checks.js` | The grimoire check. |
 | `assets/js/night/highlights.js` | The game story, key moments and summary. |
-| `assets/js/processes/night-helper.js` | The night helper. One rule here covers every character: a drunk or poisoned player's ability does nothing to the grimoire (characters only mark the exceptions, like a once-per-game ability being used up). |
+| `assets/js/processes/night-helper.js` | The night helper. |
+| `tests/` | Tests for the rules: who dies, who's protected, who learns what, who wins. They run the real rules on a pretend grimoire. If you change a character, add a case here. |
 | `assets/js/processes/deaths.js` | What happens when someone dies. |
 | `assets/js/live/` | Players' phones (encrypted, over public relays). |
 | `assets/static/data/en_GB.js` | Character data (from the official release). |
