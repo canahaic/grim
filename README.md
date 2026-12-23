@@ -146,7 +146,7 @@ The toolbar under the circle:
 2. a role with **no information to give** (easy to bluff: Mayor, Slayer, Soldier, Ravenkeeper...);
 3. a **first-night information role** (risky: town is quick to execute it, but if it's spared it's often trusted for the rest of the game).
 
-**First night reminders.** The app places the Washerwoman's, Librarian's and Investigator's reminders, the red herring and the rest, by players that fit the rules. Where there's a choice, it picks what helps evil believably. For example, the Investigator's "Wrong" reminder goes on a good player, and the Fortune Teller's red herring on a Townsfolk.
+**First night reminders.** The app places the Washerwoman's, Librarian's and Investigator's reminders, the red herring and the rest, by players that fit the rules. Where there's a choice, it picks what helps evil believably. For example, the "Wrong" reminders usually go on good players (a Minion about 15% of the time, the Demon about 5%, so nobody can be sure), and the Fortune Teller's red herring on a Townsfolk. The Spy and the Recluse are favourites, but once they have a reminder the app usually picks someone else, so the information is spread around.
 
 ### Grimoire tools
 
@@ -228,9 +228,9 @@ Each step has an Undo. **Oops - they're not dead** undoes the whole death.
 
 ### Ending the game
 
-When a team wins, the app says so (for example "The Saint was executed: evil wins!") and offers to end the game. **Tools → End game & reveal** lets you confirm the winner, then gives you:
+When a team wins, the app says so (for example "Evil wins! Ann, the Saint, was executed: their team loses.") and offers to end the game. **Tools → End game & reveal** lets you confirm the winner, then gives you:
 
-- a **reveal script** to read out, with the key moments of the game;
+- a **story** to read out as you reveal the grimoire: up to four short passages about what really went on (who was fooled and what it cost, a shot that should have won, a kill the Monk stopped...), then how the game was decided. Leave out any you don't like, or add one from **more you could tell**. Star something in the night helper to be sure it's included;
 - **who was who**, and who changed character;
 - a **summary picture** to share, and the same summary as text.
 
@@ -307,15 +307,21 @@ The interesting parts:
 | --- | --- |
 | `assets/js/night/roles.js` | The base-edition characters. Each character's entry holds everything about it: its night step, when it wakes, what happens when someone dies, how it can end the game, and how the summary tells it. |
 | `assets/js/night/roles-extra.js` | The same for the experimental characters, Travellers and Fabled. |
+| `assets/js/night/turns.js` | Who acts tonight: the one rule that the night order, the night helper and the Chambermaid all ask. It follows from the grimoire and the log, so a character changing hands needs no code of its own. A character that's different says so in its entry in `roles.js` (`wakes`, `actsTonight`, `wakesWhenDead`). |
+| `assets/js/night/winner.js` | Who has won, and why. The grimoire, the death window, the night helper and the end of the game all ask here. A character that changes the answer says so in its entry (`decidesWin`, `blocksWin`, `flipsWin`...). |
+| `assets/js/night/dying.js` | What a death sets off: who's saved, what else happens, who replaces the Demon. It runs each character's `death` rules in order; the death window only shows the result. |
+| `assets/js/night/answers.js` | What a player is told: picks the truth, a legal trick or a lie, and checks that every answer is one the rules allow. |
+| `assets/js/night/state.js` | The grimoire as the rules see it. To ask who has an ability, use `state.working(id)` (it works), `state.having(id)` (they have it) or `state.holderOf(id)` (one of them): they include anyone who borrowed it. |
 | `assets/js/night/when.js` | Shared questions about the game so far (who died today, once-per-game abilities used...). |
 | `assets/js/night/state.js` | Reads the grimoire: who's who, registration, drunkenness and poison. |
 | `assets/js/night/effects.js` | Who is drunk or poisoned and why, worked out from the characters in play and the reminders. An effect ends when whoever caused it dies, or is drunk or poisoned. It also holds the rule that a drunk or poisoned player's ability does nothing to the grimoire (characters only mark the exceptions, like a once-per-game ability being used up). |
 | `assets/js/night/log.js` | The game log. Deaths and the end of each day keep who was drunk or poisoned at that moment, so wins are judged as things were then. |
 | `assets/js/night/setup-rules.js` | Setup counts read from each character's setup text. |
 | `assets/js/night/checks.js` | The grimoire check. |
-| `assets/js/night/highlights.js` | The game story, key moments and summary. |
+| `assets/js/night/highlights.js` | The night-by-night account of the game and the summary. |
+| `assets/js/night/story.js` | The few sentences to read out at the reveal. Add a new kind in `findBeats`. |
 | `assets/js/processes/night-helper.js` | The night helper. |
-| `tests/` | Tests for the rules: who dies, who's protected, who learns what, who wins. They run the real rules on a pretend grimoire. If you change a character, add a case here. |
+| `tests/` | Tests for the rules: who dies, who's protected, who learns what, who wins. They run the real rules on a pretend grimoire. If you change a character, add a case here. `tests/guards.test.mjs` reads the code and fails if one of these shared questions is answered somewhere else again. |
 | `assets/js/processes/deaths.js` | What happens when someone dies. |
 | `assets/js/live/` | Players' phones (encrypted, over public relays). |
 | `assets/static/data/en_GB.js` | Character data (from the official release). |
