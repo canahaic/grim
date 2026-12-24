@@ -139,6 +139,7 @@ The bar under the circle changes with the game:
 | **Menu** | Always | All the tools (below) and the other screens. |
 | **Arrange** | Setup | Spaces the tokens evenly around the circle, keeping their order. Reminders move with them. |
 | **Check** | Setup | Checks the grimoire. Glows **red** when something needs fixing, **yellow** when bluffs or reminders are missing, and **green** when everything's set. |
+| **Bluffs** | Setup | The Demon's three bluffs. |
 | **Reminder** | In the game | Put any reminder on the grimoire. |
 | **Tonight** | At night | Tonight's order. |
 | The gold button | Always | The next step: **Begin the first night**, **Next**, **The day**... |
@@ -157,7 +158,7 @@ During the game it tells you who is **drunk, poisoned or without their ability**
 
 **First night reminders.** The app suggests the Washerwoman's, Librarian's and Investigator's players, the red herring and the rest. You can pick them in the **Check**, or let the app do it as you step through the night, and you can always pick something else. The first night leans towards helping evil:
 
-- a Spy or Recluse seems to be something they're not about **70%** of the time when they can be shown (the Chef's number: **80%**);
+- a Spy or Recluse seems to be something they're not about **70%** of the time when they can be shown (the Chef's number: **80%**), unless that would give the evil team away;
 - the Washerwoman gets the Spy before the Librarian does;
 - nobody gets a second reminder while somebody else would do. That includes the "Wrong" reminders and the red herring, and the app keeps a player free if a character who wakes later has nobody else to point at;
 - the "Wrong" reminders usually go on good players (a Minion about 15% of the time, the Demon about 5%, so nobody can be sure).
@@ -214,9 +215,9 @@ Each answer is labelled:
 - **Trick**: a legal answer because someone **registers** as something else (the Spy as good, the Recluse as evil, a red herring as the Demon...).
 - **Lie**: a false answer, allowed because the player is **drunk or poisoned** (or the Vortox is in play, or they're the Drunk).
 
-The app only offers false information when an ability allows it. When there's a real choice, the card says **"You choose"** and lists the options. The app's pick is marked **★**. It's the one that helps evil without being obvious: a believable lie, or a trick that muddies things for the good team. Tap another option if you prefer; **more…** shows all of them.
+The app only offers false information when an ability allows it. When there's a real choice, the card says **"You choose"** and lists the options. The app's pick is marked **★**. To find it, the app imagines hundreds of games the town could think are going on, given what everybody would claim to be, and checks with the rules how much suspicion each answer would put on the real evil team, and whether anybody would believe it. That works the same way for every character. Tap another option if you prefer: you see a few good ones of each sort, and **more…** shows all of them.
 
-You always have the last word. **Tell them something else…** lets you give any answer you like, also when the app says there's only one. It's recorded as your choice.
+You always have the last word. The small **Tell them something else…** link at the bottom lets you give any answer you like, also when the app says there's only one. If it goes against the rules as the app understands them, the card warns you, and then lets you. It's recorded as your choice.
 
 ### The day
 
