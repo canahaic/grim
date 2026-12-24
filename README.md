@@ -49,7 +49,7 @@ Blood on the Clocktower is a trademark of The Pandemonium Institute. This is an 
 2. In the repository: **Settings → Pages → Deploy from a branch → `main`, folder `/ (root)`**.
 3. After a minute or two the app is at `https://<your-name>.github.io/<repository>/`.
 
-The official character icons come with the site (`build/img/roles/`, one per character), so it doesn't need the wiki to show them and works with a poor connection. GitHub's web uploader takes 100 files at a time, so the site package comes in batches: upload each one into the repository root.
+The official character icons come with the site (`build/img/roles/`, one per character), so it doesn't need the wiki to show them and works with a poor connection. GitHub's web uploader takes 100 files at a time, so upload the whole site in batches, each one into the repository root. An update only needs the files that changed.
 
 To update, upload the new files over the old ones. Finish a game that's being played first: a game started in an older version can't be carried on in a new one if the rules engine has changed. Phones keep a copy of the app, so after an update close and reopen it (or refresh) to get the new version.
 
@@ -70,11 +70,11 @@ You can add the app to your home screen ("Add to Home Screen" in Safari, "Instal
 1. **Setup → Choose a script**: choose a script (Trouble Brewing is the easiest to learn on).
 2. **Setup → Choose the characters**: set the number of players, tick the characters, and fix anything the setup check flags ("Choose for me" or "Do this for me" does it for you).
 3. **Let players draw** (each player taps a number and sees their token) or **Add all myself** (put everyone straight on the grimoire, then show each player their character: tap their token, then **Show to player**).
-4. On the **Grimoire**, tap each token and give it the player's name. Drag tokens to where people sit, then tap **Arrange**.
-5. Tap **Check**. When it glows green you're ready. (The app chooses the bluffs, the red herring and so on when the night begins, or you can choose the bluffs yourself.)
-6. **Night Order → Step through the night**. Do what each card says and tap **Next**.
-7. In the day, tap **The day** in the corner of the grimoire: write down the nominations and votes, or just who was executed, and anything else that happens. Then tap **Night falls**.
-8. When a team wins, the app tells you. **Tools → End game & reveal** gives you a reveal script and a summary to share.
+4. On the grimoire, tap each token and give it the player's name. Drag tokens to where people sit, then tap **Arrange**.
+5. Tap **Check**. Red means something's wrong, yellow means the bluffs or a first night reminder are missing, green means you're ready. (You can start on yellow: the app chooses the rest.)
+6. Tap **Begin the first night**, then **Next** in the bar. Do what each card says and tap **Next** again.
+7. In the day, tap a player and **Mark as dead** when they're executed. Or tap **The day** to write down nominations, votes and what players do. Then tap **Start the night**.
+8. When a team wins, the app tells you. **Menu → End game & reveal** gives you a reveal script and a summary to share.
 
 New to storytelling? Turn on **Setup → New storyteller guide**. It walks you through all of this on screen, one step at a time.
 
@@ -84,15 +84,15 @@ New to storytelling? Turn on **Setup → New storyteller guide**. It walks you t
 
 ### The layout
 
-The bar at the bottom switches between the main screens:
+The grimoire is the main screen, and you can run the whole game from it. Every screen has the same bar at the bottom. Its **Menu** holds the grimoire tools and the other screens:
 
+- **Grimoire**: the circle of tokens.
 - **Setup**: the script, the characters, players, players' phones and the guide.
-- **Grimoire**: the circle of tokens and the grimoire tools.
-- **Night Order**: tonight's order and the night helper.
+- **Night Order**: the whole night order, to read or to step through.
 - **Info Tokens**: cards to show players ("This is the Demon", "You are", and your own).
 - **More**: notes, jinxes, the character sheet and information about the app.
 
-The script's name is shown at the top. When players' phones are connected, a small pill there shows how many.
+On the other screens, **Go to the grimoire** takes you back, and the script's name is at the top. When players' phones are connected, a small pill shows how many.
 
 ### Setup
 
@@ -120,23 +120,28 @@ The script's name is shown at the top. When players' phones are connected, a sma
   - mark them as dead or bring them back to life and track their ghost vote;
   - turn the token upside down (alignment);
   - replace or remove the character;
-  - show the token to the player;
+  - show the player their character;
+  - **hand them the phone** (see below);
   - change who the Drunk thinks they are.
 - **Drag tokens** to move them. Their reminders go with them.
 - **Reminders** sit along the line from each player towards the middle of the circle, so it's always clear whose they are. During the game the app puts them down and takes them away.
-- The corner shows **how many votes** an execution needs, and by day the button **The day**.
+- By day, the middle of the circle says **how many votes** an execution needs.
+- At night, a **gold ring** marks everyone who wakes, and the brightest is next. A tick means they've been. Tap a token with a ring to see just their turn.
 
-Once the game has begun, you can still change the grimoire by hand (another character, the other side, back to life, a new seat): the game follows your change, with an **Undo**.
+**What you do on the grimoire is the record.** Mark somebody as dead, or put a reminder beside them ("Poisoned", "Protected"...), and the app works out what happened: the Demon's attack, the execution, the Poisoner's choice. It only asks when there's more than one possibility. You can also change a character, a side or a seat, or bring somebody back to life. Every change has an **Undo**.
 
-The toolbar under the circle:
+**Hand them the phone.** Tap a player's token, then **Hand them the phone**, to let them choose players or characters themselves or look something up. They only see what they're allowed to see.
 
-| Button | What it does |
-| --- | --- |
-| **Arrange** | Spaces the tokens evenly around a circle, keeping their order. Reminders move with them. |
-| **Check** | Checks the grimoire. Glows **red** when something needs fixing and **green** when everything's set. |
-| **Bluffs** | The Demon's three bluffs. |
-| **Anchor** | Locks the tokens so they can't be moved by accident. |
-| **Tools** | The rest of the tools (below). |
+The bar under the circle changes with the game:
+
+| Button | When | What it does |
+| --- | --- | --- |
+| **Menu** | Always | All the tools (below) and the other screens. |
+| **Arrange** | Setup | Spaces the tokens evenly around the circle, keeping their order. Reminders move with them. |
+| **Check** | Setup | Checks the grimoire. Glows **red** when something needs fixing, **yellow** when bluffs or reminders are missing, and **green** when everything's set. |
+| **Reminder** | In the game | Put any reminder on the grimoire. |
+| **Tonight** | At night | Tonight's order. |
+| The gold button | Always | The next step: **Begin the first night**, **Next**, **The day**... |
 
 Before the game, **Check** lists:
 - **Problems**: the wrong number of each character type, a Marionette not next to the Demon, characters that can't be in one game...
@@ -150,15 +155,24 @@ During the game it tells you who is **drunk, poisoned or without their ability**
 2. a role with **no information to give** (easy to bluff: Mayor, Slayer, Soldier, Ravenkeeper...);
 3. a **first-night information role** (risky: town is quick to execute it, but if it's spared it's often trusted for the rest of the game).
 
-**First night reminders.** As you step through the first night, the app picks the Washerwoman's, Librarian's and Investigator's players, the red herring and the rest, and places the reminders. Where there's a choice, it picks what helps evil believably, and you can pick something else. For example, the "Wrong" reminders usually go on good players (a Minion about 15% of the time, the Demon about 5%, so nobody can be sure), and the Fortune Teller's red herring on a Townsfolk. The Spy and the Recluse are favourites, but once they have a reminder the app usually picks someone else, so the information is spread around.
+**First night reminders.** The app suggests the Washerwoman's, Librarian's and Investigator's players, the red herring and the rest. You can pick them in the **Check**, or let the app do it as you step through the night, and you can always pick something else. The first night leans towards helping evil:
+
+- a Spy or Recluse seems to be something they're not about **70%** of the time when they can be shown (the Chef's number: **80%**);
+- the Washerwoman gets the Spy before the Librarian does;
+- nobody gets a second reminder while somebody else would do. That includes the "Wrong" reminders and the red herring, and the app keeps a player free if a character who wakes later has nobody else to point at;
+- the "Wrong" reminders usually go on good players (a Minion about 15% of the time, the Demon about 5%, so nobody can be sure).
 
 ### Grimoire tools
 
-Tap **Tools** for:
+Tap **Menu** for:
 
 | Tool | What it does |
 | --- | --- |
 | **Reminder** | Put any reminder on the grimoire. |
+| **Bluffs** | The Demon's three bluffs. |
+| **Check** / **Arrange** | As in the bar. |
+| **Anchor** | Locks the tokens so they can't be moved by accident. |
+| **Undo** | Takes the last thing back. |
 | **The day** | Nominations, votes, the execution, and everything players say and do by day. See [The day](#the-day). |
 | **Game so far** | The night-by-night story of the game so far. See [Game so far](#game-so-far). |
 | **End game & reveal** | Finish the game: who won, a reveal script and a summary to share. |
@@ -173,10 +187,10 @@ Tap **Tools** for:
 
 **Night Order** lists the characters in play in the order they wake. The tabs switch between the **First night** and **Other nights**, and switch by themselves as the game goes on. Tap a character to read about them. The red rows are the evil team's setup (**Minion info** and **Demon info**).
 
-Tap **Step through the night** to open the **night helper**. It only stops at characters who have something to do tonight: the Ravenkeeper only on the night they die, the Undertaker only after an execution. For each one it shows:
+The night order is a guide: use as much of it as you like. Tap **Next** in the grimoire's bar (or **Step through the night** here) to open the **night helper**. It only stops at characters who have something to do tonight: the Ravenkeeper only on the night they die, the Undertaker only after an execution. For each one it shows:
 
 1. **Who**: the player to wake.
-2. **Their choice**: if they choose a player or a character, pick it from the menu. The menus only offer what the rules allow.
+2. **Their choice**: if they choose a player or a character, pick it from the menu, or tap **Hand them the phone** and let them choose. The menus only offer what the rules allow.
 3. **What to tell them**, if they learn something.
 4. **Show to player**: shows it as a card you can turn round to the player.
 
@@ -204,27 +218,27 @@ The app only offers false information when an ability allows it. When there's a 
 
 ### The day
 
-Tap **The day** in the corner of the grimoire (or **Tools → The day**). There you record what happens, as much or as little as you like:
+Tap **The day** in the grimoire's bar (or **Menu → The day**). You don't have to: marking the executed player as dead on the grimoire is enough. There you record what happens, as much or as little as you like:
 
 - **Nominations and the execution.** Write down who nominated whom and who voted, and the app keeps count and says who's about to die. Or just say who was executed.
 - **What players say and do.** The Slayer's shot, a guess at the Damsel, the Gossip's statement, the Travellers who act by day... Only what's possible in this game is offered, also to somebody who has another character's ability.
 - **Up to you.** What the storyteller decides, such as somebody who broke their madness.
 
-The app works out what comes of it, and asks when it's your decision. For example, when the Slayer shoots the Recluse, it asks whether the Recluse registers as the Demon. **Undo** takes the last thing back. When the day is over, tap **Night falls**.
+The app works out what comes of it, and asks when it's your decision. For example, when the Slayer shoots the Recluse, it asks whether the Recluse registers as the Demon. **Undo** takes the last thing back. When the day is over, tap **Start the night**.
 
 ### Deaths
 
-Most deaths happen by themselves: at night from the helper, by day from **The day**. You can also tap a player's token, then **Mark as dead**, and the app asks **how they died**: executed, because of an ability, or just to put a mistake right (then nothing comes of it). A Traveller is exiled.
+Most deaths happen by themselves: at night from the helper, by day from **The day**. You can also tap a player's token, then **Mark as dead**, and the app records how they must have died. If it could have been more than one thing, it asks **how they died**; you can also say it's only to put a mistake right (then nothing comes of it). A Traveller is exiled.
 
 The app handles what follows: who's protected, who becomes the Demon, whose ability starts or ends, and whether the game is over.
 
 ### Game so far
 
-**Tools → Game so far** shows the story of the game up to now, night by night and day by day. You'll see the evil team and the bluffs, who learned what (and whether it was true, a trick or a lie), who was poisoned or protected, who died and how. It opens at the latest night. It builds up as you step through the nights and record the days. It's the same story the end-of-game summary tells.
+**Menu → Game so far** shows the story of the game up to now, night by night and day by day. You'll see the evil team and the bluffs, who learned what (and whether it was true, a trick or a lie), who was poisoned or protected, who died and how. It opens at the latest night. It builds up as you step through the nights and record the days. It's the same story the end-of-game summary tells.
 
 ### Ending the game
 
-When a team wins, the app says so (for example "Evil wins! Ann, the Saint, was executed: their team loses.") and offers to end the game. **Tools → End game & reveal** lets you confirm the winner, then gives you:
+When a team wins, the app says so (for example "Evil wins! Ann, the Saint, was executed: their team loses.") and offers to end the game. **Menu → End game & reveal** lets you confirm the winner, then gives you:
 
 - a **story** to read out as you reveal the grimoire: up to four short passages about what really went on (who was fooled and what it cost, a shot that should have won, a kill the Monk stopped...), then how the game was decided. Leave out any you don't like, or add one from **more you could tell**;
 - **who was who**, and who changed character;
@@ -250,7 +264,7 @@ Everyone needs an internet connection. Messages travel through free public relay
 
 ### Saving and moving a game
 
-The game is saved on your device as you go, so closing the app or refreshing is safe. **Tools → Save / Load** saves everything to a file or text: the game so far, the grimoire, bluffs, notes and connected phones. Load it on another device to carry on there.
+The game is saved on your device as you go, so closing the app or refreshing is safe. **Menu → Save / Load** saves everything to a file or text: the game so far, the grimoire, bluffs, notes and connected phones. Load it on another device to carry on there.
 
 ### Custom scripts and experimental characters
 
@@ -278,7 +292,7 @@ The app follows the rules, but it's your game:
 - **Use Arrange and Anchor** once everyone's seated, so you don't knock tokens out of place mid-game.
 - **Do the Check before the first night.** Green means the setup is right.
 - **Use "Game so far"** whenever you lose track. It's also good for checking what a player was told on an earlier night.
-- **For the Spy**, hand them your phone on the Grimoire tab.
+- **For the Spy**, show them your phone on the grimoire itself.
 
 ---
 
