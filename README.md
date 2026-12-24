@@ -295,12 +295,13 @@ The app follows the rules, but it's your game:
 
 ### Puzzles
 
-**Menu → Puzzles** has logic puzzles: a game of Trouble Brewing is nearly over, and from what everybody says you work out who's the Imp and who's the Minion. They don't touch the game on your grimoire.
+**Menu → Puzzles** has logic puzzles: a game is nearly over, and from what everybody says you work out who's the Demon and who's the Minion. They don't touch the game on your grimoire.
 
 - Tap **The Imp**, **The Minion** or **Good**, then tap a player to mark them. **Check** tells you if you're right, and **Hint** gives away a good player.
 - Every puzzle has **exactly one answer**: the app has tried every other evil team, with the real rules.
 - **Why not?** shows the few clues that can't all be true if it's who you say. When you've solved it, move the Imp or the Minion to see why it couldn't be anybody else.
-- The app comes with 30 puzzles, easy to hard. After those it makes its own, as many as you like. That can take a while on an older phone.
+- They can come **from any script**: Trouble Brewing, Bad Moon Rising, Sects & Violets, or whichever script you last loaded in the app. Characters whose ability depends on the storyteller's judgement, on votes or on players' own words are left out; the page says who, and why.
+- The app comes with 90 puzzles, 30 for each of the three scripts above, easy to hard. It also makes its own, as many as you like, for 5 to 8 players. That can take a while on an older phone, and longer for scripts where a lot can happen at night.
 
 ---
 
