@@ -163,6 +163,7 @@ During the game it tells you who is **drunk, poisoned or without their ability**
 - a Spy or Recluse seems to be something they're not about **70%** of the time when they can be shown (the Chef's number: **80%**; the Librarian: see below), unless that would give the evil team away;
 - the Librarian is seldom shown the Spy (**20%**): usually it's a real Outsider, or "none" if there isn't one;
 - somebody drunk or poisoned is usually told something false about good players, a Minion now and then, and seldom the Demon: once the town finds out it was false, whoever it named is the first they look at;
+- a Drunk who thinks they're the Fortune Teller gets a red herring as well, and is told "yes" about them;
 - the Washerwoman gets the Spy before the Librarian does;
 - nobody gets a second reminder while somebody else would do. That includes the "Wrong" reminders and the red herring, and the app keeps a player free if a character who wakes later has nobody else to point at;
 - the "Wrong" reminders usually go on good players (a Minion about 15% of the time, the Demon about 5%, so nobody can be sure).
