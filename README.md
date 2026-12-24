@@ -216,6 +216,8 @@ Each answer is labelled:
 
 The app only offers false information when an ability allows it. When there's a real choice, the card says **"You choose"** and lists the options. The app's pick is marked **★**. It's the one that helps evil without being obvious: a believable lie, or a trick that muddies things for the good team. Tap another option if you prefer; **more…** shows all of them.
 
+You always have the last word. **Tell them something else…** lets you give any answer you like, also when the app says there's only one. It's recorded as your choice.
+
 ### The day
 
 Tap **The day** in the grimoire's bar (or **Menu → The day**). You don't have to: marking the executed player as dead on the grimoire is enough. There you record what happens, as much or as little as you like:
