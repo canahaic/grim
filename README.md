@@ -10,7 +10,8 @@ This is a modified build of **[Pocket Grimoire](https://github.com/Skateside/poc
 - rules logic for **every official character**, including the experimental ones, so custom scripts work;
 - a **game log**, a **"Game so far"** view and an **end-of-game summary** you can share;
 - **players' phones**: players join with a code and receive their character and night info;
-- a **new storyteller guide** that walks you through your first game.
+- a **new storyteller guide** that walks you through your first game;
+- **logic puzzles**: find the evil team, with exactly one answer each.
 
 Blood on the Clocktower is a trademark of The Pandemonium Institute. This is an unofficial, non-commercial fan tool, made under the [Community Created Content Policy](https://bloodontheclocktower.com/pages/community-created-content-policy) and released under the GPL-3.0 licence (see `LICENSE`).
 
@@ -37,6 +38,7 @@ Blood on the Clocktower is a trademark of The Pandemonium Institute. This is an 
   - [Saving and moving a game](#saving-and-moving-a-game)
   - [Custom scripts and experimental characters](#custom-scripts-and-experimental-characters)
   - [Running a game your own way](#running-a-game-your-own-way)
+  - [Puzzles](#puzzles)
 - [Tips](#tips)
 - [Building from source](#building-from-source)
 - [Credits](#credits)
@@ -182,6 +184,7 @@ Tap **Menu** for:
 | **Add traveller** / **Add fabled** | Add a Traveller or a Fabled (or Loric) to the game. |
 | **Show tokens** | Show a player a character token full-screen. |
 | **Token Settings** | Token size and display options. |
+| **Puzzles** | Logic puzzles for between games. See [Puzzles](#puzzles). |
 | **Clear Grimoire** | Start again (asks first). |
 
 ### The night order and the night helper
@@ -287,6 +290,15 @@ The app follows the rules, but it's your game:
 - who dies, who's drunk and what false information to give is yours to pick wherever the rules leave it to the storyteller;
 - everything can be undone, one step at a time.
 
+### Puzzles
+
+**Menu → Puzzles** has logic puzzles: a game of Trouble Brewing is nearly over, and from what everybody says you work out who's the Imp and who's the Minion. They don't touch the game on your grimoire.
+
+- Tap **The Imp**, **The Minion** or **Good**, then tap a player to mark them. **Check** tells you if you're right, and **Hint** gives away a good player.
+- Every puzzle has **exactly one answer**: the app has tried every other evil team, with the real rules.
+- **Why not?** shows the few clues that can't all be true if it's who you say. When you've solved it, move the Imp or the Minion to see why it couldn't be anybody else.
+- The app comes with 30 puzzles, easy to hard. After those it makes its own, as many as you like. That can take a while on an older phone.
+
 ---
 
 ## Tips
@@ -325,6 +337,7 @@ The interesting parts:
 | `assets/js/night/story.js` | The few sentences to read out at the reveal. Add a new kind in `findBeats`. |
 | `assets/js/night/setup-rules.js` | Setup counts read from each character's setup text. |
 | `assets/js/live/` | Players' phones (encrypted, over public relays). |
+| `assets/js/puzzles/` | The logic puzzles: making them (`make.js`), solving them with the rules engine (`solve.js`), and why a wrong guess is wrong (`why.js`). `tools/puzzles/` writes the ready-made set, and has a second solver that doesn't use the engine, to check the first. |
 | `assets/static/data/en_GB.js` | Character data (from the official release). |
 | `tests/core/` | Tests for the rules, character by character, and whole games played by themselves. If you change a character, add a case here. |
 
