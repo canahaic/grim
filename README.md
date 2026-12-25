@@ -132,7 +132,7 @@ On the other screens, **Go to the grimoire** takes you back, and the script's na
 
 **What you do on the grimoire is the record.** Mark somebody as dead, or put a reminder beside them ("Poisoned", "Protected"...), and the app works out what happened: the Demon's attack, the execution, the Poisoner's choice. It only asks when there's more than one possibility. You can also change a character, a side or a seat, or bring somebody back to life. Every change has an **Undo**.
 
-**Hand them the phone.** Tap a player's token, then **Hand them the phone**, to let them choose players or characters themselves or look something up. They only see what they're allowed to see.
+**Hand them the phone.** Tap a player's token, then **Hand them the phone**, to let them choose players or characters themselves or look something up. They only see what they're allowed to see: at night, the circle doesn't show who else has died (or come back to life) since dusk.
 
 The bar under the circle changes with the game:
 
@@ -177,7 +177,7 @@ Tap **Menu** for:
 | **Reminder** | Put any reminder on the grimoire. |
 | **Bluffs** | The Demon's three bluffs. |
 | **Check** / **Arrange** | As in the bar. |
-| **Anchor** | Locks the tokens so they can't be moved by accident. |
+| **Padlock** (corner of the grimoire) | Locks the characters so they can't be moved by accident. Reminders still move. |
 | **Undo** | Takes the last thing back. |
 | **The day** | Nominations, votes, the execution, and everything players say and do by day. See [The day](#the-day). |
 | **Game so far** | The night-by-night story of the game so far. See [Game so far](#game-so-far). |
@@ -308,7 +308,7 @@ The app follows the rules, but it's your game:
 ## Tips
 
 - **Name the players.** Every instruction then reads "Point to Ann and Bo" instead of "Seat 3 and Seat 7".
-- **Use Arrange and Anchor** once everyone's seated, so you don't knock tokens out of place mid-game.
+- **Use Arrange and the padlock** once everyone's seated, so you don't knock tokens out of place mid-game.
 - **Do the Check before the first night.** Green means the setup is right.
 - **Use "Game so far"** whenever you lose track. It's also good for checking what a player was told on an earlier night.
 - **For the Spy**, show them your phone on the grimoire itself.
